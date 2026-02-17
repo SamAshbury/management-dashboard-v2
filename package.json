@@ -6,7 +6,6 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
     "cypress:open": "cypress open",
     "cypress:run": "cypress run",
     "test": "start-server-and-test dev http://localhost:3000 cypress:run"
